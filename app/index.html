@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <title>Hacksudo Portal - Login</title>
+  <style>
+    body { background:#f1f1f1; display:flex; justify-content:center; align-items:center; height:100vh; font-family:Arial; }
+    .login-box { background:white; padding:30px; border-radius:8px; width:300px; box-shadow:0 0 15px rgba(0,0,0,0.2); }
+    input { width:100%; padding:8px; margin-top:10px; }
+    button { width:100%; margin-top:15px; padding:10px; background:#007bff; color:white; border:none; cursor:pointer; border-radius:4px; }
+    button:hover { background:#005ec8; }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <h2 style="text-align:center;">Hacksudo Employee Portal</h2>
+    <form method="post" action="/login">
+      <input type="text" name="username" placeholder="Username" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <button type="submit">Sign In</button>
+      <p style="text-align:center;margin-top:10px;font-size:12px;">Demo: admin / Password***</p>
+    </form>
+  </div>
+</body>
+</html>

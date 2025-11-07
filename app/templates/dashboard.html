@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hacksudo Corp — Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body class="dashboard-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">Hacksudo Corp — Employee Portal</div>
+      <div class="user-area">
+        <span>Signed in as <strong>{{ user }}</strong></span>
+        <a href="/logout" class="btn small">Sign out</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel profile-panel">
+      <h2>Your Profile</h2>
+      <div class="profile-grid">
+        <div class="avatar"> <span class="avatar-initial">{{ user[0]|upper }}</span> </div>
+        <div class="meta">
+          <p><strong>Name:</strong> {{ meta.display_name or user }}</p>
+          <p><strong>Username:</strong> {{ user }}</p>
+          <p><strong>Email:</strong> {{ meta.email or (user + '@acme.corp') }}</p>
+          <p><strong>Last login:</strong> {{ meta.last_login_str }}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Upload Document (simulation)</h3>
+      <p>This upload widget simulates a secure file scan and does not store uploaded files.</p>
+
+      <form id="uploadForm" enctype="multipart/form-data" method="post" action="/upload">
+        <input id="file" name="file" type="file" />
+        <div class="form-actions">
+          <button id="uploadBtn" type="button" class="btn primary">Upload & Scan</button>
+        </div>
+      </form>
+
+      <div id="uploadResult" class="msg" style="margin-top:12px;"></div>
+    </section>
+
+    <section class="panel">
+      <h3>Support</h3>
+      <p>If you need help, contact <code>it-support@hacksudo.corp</code>.</p>
+    </section>
+  </main>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

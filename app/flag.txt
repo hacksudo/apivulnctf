@@ -1,0 +1,1 @@
+CTF{rce_local_lab_success}

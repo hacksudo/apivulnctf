@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <title>Dashboard - hacksudo Portal</title>
+  <style>
+    body { margin:0; font-family:Arial; background:#f7f8fa; }
+    .topbar { background:#2d2f36; color:white; padding:12px 20px; display:flex; justify-content:space-between; }
+    .container { padding:20px; }
+    .panel { background:white; padding:20px; margin-bottom:20px; border-radius:8px; box-shadow:0 0 6px rgba(0,0,0,0.1); }
+    .btn { padding:8px 14px; background:#007bff; color:white; border-radius:4px; text-decoration:none; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div>Hacksudo Corp — Dashboard</div>
+    <div><a class="btn" href="/logout">Logout</a></div>
+  </div>
+
+  <div class="container">
+
+    <div class="panel">
+      <h3>User Profile</h3>
+      <p><strong>Username:</strong> admin</p>
+      <p><strong>Email:</strong> admin@hacksudo.corp</p>
+    </div>
+
+    <div class="panel">
+      <h3>Upload Document (Simulation)</h3>
+      <form id="uploadForm" enctype="multipart/form-data" method="post" action="/upload">
+        <input type="file" name="file">
+        <button class="btn" type="submit">Upload & Scan</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
